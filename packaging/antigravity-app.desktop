@@ -1,0 +1,14 @@
+[Desktop Entry]
+# Named after the app's own desktopName (antigravity-app.desktop), which is
+# also its Wayland app_id, so the window maps to this entry.
+Type=Application
+Name=Antigravity
+GenericName=AI Agent Platform
+Comment=Google Antigravity agent platform
+Exec=/usr/bin/antigravity %U
+Icon=antigravity
+Terminal=false
+StartupNotify=true
+Categories=Development;IDE;
+MimeType=x-scheme-handler/antigravity;
+Keywords=AI;agent;Gemini;Google;
