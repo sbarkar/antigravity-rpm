@@ -15,7 +15,7 @@ jobs:
   shellcheck:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: shellcheck -S style install.sh update.sh scripts/*.sh
 
   build:
@@ -28,7 +28,7 @@ jobs:
         run: |
           zypper -n --gpg-auto-import-keys ref
           zypper -n in --no-recommends rpm-build tar gzip cpio findutils python3 curl grep
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fetch and check the official tarball
         run: scripts/fetch-official-tarball.sh in | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Build RPM
